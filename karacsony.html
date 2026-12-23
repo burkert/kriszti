@@ -31,13 +31,20 @@ h1{font:400 clamp(2.7rem,12vw,5.2rem)/1.02 Caprasimo,Georgia,serif;text-wrap:bal
 .ont .tej{animation:ontes 1.5s cubic-bezier(.2,.75,.25,1) both}
 .ont .t2{animation-delay:.3s}.ont .t3{animation-delay:.55s}.ont .t4{animation-delay:.8s}
 @keyframes ontes{from{transform:scale(0);opacity:0}25%{opacity:1}to{transform:none;opacity:1}}
-@media(min-width:56rem){main{grid-template-columns:1fr 1.1fr;gap:4rem;padding:3rem}.kave{order:2;width:100%}}
+[hidden]{display:none!important}
+.foto{margin:-1.5rem calc(50% - 50vw) 0;height:min(105vw,58svh);background:var(--porkolt)}
+.foto img{display:block;width:100%;height:100%;object-fit:cover;object-position:50% 74%}
+.foto-jegyzet{margin-top:1.5rem;font-size:.9rem}.foto-jegyzet a{color:inherit}
+@media(min-width:56rem){main{grid-template-columns:1fr 1.1fr;gap:4rem;padding:3rem}.kave{order:2;width:100%}.foto{order:2;position:absolute;top:0;right:0;bottom:0;left:52%;margin:0;height:auto}main{position:static}body{position:relative}main>div{grid-column:1}}
 @media(prefers-reduced-motion:reduce){.ont .tej{animation:none}}
 </style>
 </head>
 <body>
 <main>
-<button class="kave ont" type="button" aria-label="Kávéscsésze tejhabból öntött szívvel. Koppints rá, és újra kirajzolódik a szív.">
+<figure class="foto">
+<img src="https://images.unsplash.com/photo-1533776992670-a72f4c28235e?ixlib=rb-4.1.0&amp;q=80&amp;fm=jpg&amp;crop=entropy&amp;cs=srgb&amp;w=1200" srcset="https://images.unsplash.com/photo-1533776992670-a72f4c28235e?ixlib=rb-4.1.0&amp;q=80&amp;fm=jpg&amp;crop=entropy&amp;cs=srgb&amp;w=800 800w, https://images.unsplash.com/photo-1533776992670-a72f4c28235e?ixlib=rb-4.1.0&amp;q=80&amp;fm=jpg&amp;crop=entropy&amp;cs=srgb&amp;w=1200 1200w, https://images.unsplash.com/photo-1533776992670-a72f4c28235e?ixlib=rb-4.1.0&amp;q=80&amp;fm=jpg&amp;crop=entropy&amp;cs=srgb&amp;w=1800 1800w" sizes="(min-width:56rem) 50vw, 100vw" width="1200" height="1500" fetchpriority="high" alt="Zöld csésze kávé, a tetején tejhabból öntött szívvel, fa asztalon." onerror="this.parentNode.hidden=true;document.querySelector('.kave').hidden=false">
+</figure>
+<button class="kave ont" type="button" hidden aria-label="Kávéscsésze tejhabból öntött szívvel. Koppints rá, és újra kirajzolódik a szív.">
 <svg viewBox="0 0 600 560" aria-hidden="true">
 <defs>
 <radialGradient id="k"><stop offset="0" stop-color="#A9652F"/><stop offset=".72" stop-color="#8A4A20"/><stop offset="1" stop-color="#522611"/></radialGradient>
@@ -75,6 +82,7 @@ h1{font:400 clamp(2.7rem,12vw,5.2rem)/1.02 Caprasimo,Georgia,serif;text-wrap:bal
 <h2>Egynapos barista tanfolyam</h2>
 <dl><div><dt>Kinek</dt><dd>Krisztinek</dd></div><div><dt>Kitől</dt><dd>Csabától, szeretettel</dd></div></dl>
 </section>
+<p class="foto-jegyzet">Fotó: <a href="https://unsplash.com/photos/_Tw4vCs9C-8">Pablo Merchán Montes, Unsplash</a></p>
 </div>
 </main>
 <script>
